@@ -3556,6 +3556,218 @@ body {
   color: #2c3e50;
 }
 
+/* Drenaje Pluvial Page Styles */
+.drenaje-pluvial-page {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 80px);
+  background-color: #f5f5f5;
+}
+
+.drenaje-pluvial-main-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.drenaje-left-column {
+  width: 320px;
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  min-height: 100%;
+}
+
+.period-selection-section {
+  margin-top: 10px;
+}
+
+.period-selection-section h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 600;
+  border-bottom: 1px solid #4a6a8a;
+  padding-bottom: 10px;
+}
+
+.year-selector-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.year-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.year-selector label {
+  font-size: 14px;
+  color: #e0e0e0;
+  font-weight: 500;
+}
+
+.year-dropdown {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #4a6a8a;
+  background-color: #243443;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.year-dropdown:hover {
+  border-color: #5dade2;
+}
+
+.year-dropdown:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.estadisticas-button {
+  background-color: #ff8c00;
+  color: white;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+.estadisticas-button:hover {
+  background-color: #e67e00;
+}
+
+.estadisticas-button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.estadisticas-button .icon {
+  font-size: 18px;
+}
+
+.drenaje-canvas-area {
+  flex: 1;
+  padding: 20px;
+  overflow: auto;
+  background-color: #ffffff;
+}
+
+.canvas-quadrants {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+  height: 100%;
+  min-height: 600px;
+}
+
+/* Adjust pie chart legend spacing - bring legend closer to pie */
+.quadrant-2 .chart-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quadrant-2 canvas {
+  flex-shrink: 0;
+}
+
+.quadrant {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+}
+
+.quadrant-2 {
+  overflow: visible !important;
+}
+
+.quadrant h4 {
+  margin: 0 0 15px 0;
+  font-size: 16px;
+  color: #2c3e50;
+  font-weight: 600;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 8px;
+}
+
+.chart-container {
+  flex: 1;
+  min-height: 200px;
+  position: relative;
+  overflow: visible;
+}
+
+.quadrant-2 .chart-container {
+  overflow: visible !important;
+  padding-right: 40px;
+  padding-left: 10px;
+  min-height: 250px;
+}
+
+.quadrant-2 canvas {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+.quadrant-dropdown-container {
+  margin-bottom: 15px;
+}
+
+.quadrant-dropdown-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.quadrant-dropdown {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  background-color: #ffffff;
+  color: #2c3e50;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.quadrant-dropdown:hover {
+  border-color: #3498db;
+}
+
+.quadrant-dropdown:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
 /* Bridge Info Table */
 .bridge-info-table-container-three-columns {
   display: flex;

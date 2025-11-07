@@ -8,6 +8,19 @@ import { searchSegments, calculateStatistics } from './utils/segmentUtils';
 import { Segment } from './types/Segment';
 import { Bridge } from './types/Bridge';
 import { loadBridgesFromExcel, loadBridgesFromPublic } from './utils/bridgeLoader';
+import { loadDrenajePluvialFromPublic, DrenajePluvialData } from './utils/drenajePluvialLoader';
+import { Bar, Pie } from 'react-chartjs-2';
+import {
+  Chart as ChartJS,
+  CategoryScale,
+  LinearScale,
+  BarElement,
+  ArcElement,
+  Title,
+  Tooltip,
+  Legend,
+} from 'chart.js';
+import ChartDataLabels from 'chartjs-plugin-datalabels';
 
 function App() {
   const { segments, loading, error } = useSegments();
@@ -37,6 +50,58 @@ function App() {
   const [selectedBridge, setSelectedBridge] = useState<Bridge | null>(null);
   const [bridgesLoading, setBridgesLoading] = useState<boolean>(false);
   const bridgeMarkersRef = useRef<Map<string, any>>(new Map());
+  
+  // Drenaje Pluvial state
+  const [drenajeData, setDrenajeData] = useState<DrenajePluvialData[]>([]);
+  const [drenajeLoading, setDrenajeLoading] = useState<boolean>(false);
+  const [startYear, setStartYear] = useState<number>(2020);
+  const [endYear, setEndYear] = useState<number>(2024);
+  const [showStatistics, setShowStatistics] = useState<boolean>(false);
+  const [selectedColumn, setSelectedColumn] = useState<string>('Limpieza y mantenimiento de puntos');
+  
+  // Column options (columns D to O) with units
+  const columnOptions = [
+    'Limpieza y mantenimiento de puntos',
+    'Imbornales Limpiados',
+    'Parrillas Intervenidas',
+    'Alcantarillado',
+    'Bote de sedimento',
+    'Reparacion de conten',
+    'Colocacion de tapas o levantamiento',
+    'Losa de Imbornal',
+    'Reconstruccion de acera',
+    'Cuneteo',
+    'Ruta diaria',
+    'Colocacion de parrillas'
+  ];
+
+  // Units mapping for each column
+  const columnUnits: { [key: string]: string } = {
+    'Limpieza y mantenimiento de puntos': 'puntos',
+    'Imbornales Limpiados': 'uds.',
+    'Parrillas Intervenidas': 'uds.',
+    'Alcantarillado': 'ml',
+    'Bote de sedimento': 'm3',
+    'Reparacion de conten': 'ML.',
+    'Colocacion de tapas o levantamiento': 'Uds',
+    'Losa de Imbornal': 'M2',
+    'Reconstruccion de acera': 'M2',
+    'Cuneteo': 'Ml.',
+    'Ruta diaria': 'Km',
+    'Colocacion de parrillas': 'Ud.'
+  };
+  
+  // Register Chart.js components
+  ChartJS.register(
+    CategoryScale,
+    LinearScale,
+    BarElement,
+    ArcElement,
+    Title,
+    Tooltip,
+    Legend,
+    ChartDataLabels
+  );
   
   // Mock data for historical activities - in production this would come from an API
   const historicalActivities = [
@@ -853,6 +918,218 @@ function App() {
     setSelectedBridge(bridge);
   }, []);
 
+  // Handle loading Drenaje Pluvial data
+  const handleLoadDrenajeData = useCallback(async () => {
+    setDrenajeLoading(true);
+    try {
+      const data = await loadDrenajePluvialFromPublic();
+      setDrenajeData(data);
+    } catch (error) {
+      console.error('Error loading Drenaje Pluvial data:', error);
+    } finally {
+      setDrenajeLoading(false);
+    }
+  }, []);
+
+  // Calculate chart data for inversion by year
+  const inversionChartData = useMemo(() => {
+    if (drenajeData.length === 0) {
+      return {
+        labels: [],
+        datasets: []
+      };
+    }
+
+    // Filter data by selected year range
+    const filteredData = drenajeData.filter(item => 
+      item.Año >= startYear && item.Año <= endYear
+    );
+
+    // Group by year and sum inversions
+    const yearTotals: { [key: number]: number } = {};
+    filteredData.forEach(item => {
+      if (!yearTotals[item.Año]) {
+        yearTotals[item.Año] = 0;
+      }
+      yearTotals[item.Año] += item['Inversion (RD$)'];
+    });
+
+    // Sort years
+    const years = Object.keys(yearTotals).map(Number).sort((a, b) => a - b);
+    const totals = years.map(year => yearTotals[year]);
+
+    return {
+      labels: years.map(year => year.toString()),
+      datasets: [
+        {
+          label: 'Inversión (RD$)',
+          data: totals,
+          backgroundColor: 'rgba(54, 162, 235, 0.6)',
+          borderColor: 'rgba(54, 162, 235, 1)',
+          borderWidth: 1,
+        },
+      ],
+    };
+  }, [drenajeData, startYear, endYear]);
+
+  const inversionChartOptions = {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: {
+        display: true,
+        position: 'top' as const,
+      },
+      title: {
+        display: false,
+      },
+    },
+    scales: {
+      y: {
+        beginAtZero: true,
+        ticks: {
+          callback: function(value: any) {
+            return new Intl.NumberFormat('es-DO', {
+              style: 'currency',
+              currency: 'DOP',
+              minimumFractionDigits: 0,
+            }).format(value);
+          },
+        },
+      },
+    },
+  };
+
+  // Calculate pie chart data for selected column
+  const pieChartData = useMemo(() => {
+    if (drenajeData.length === 0 || !selectedColumn) {
+      return {
+        labels: [],
+        datasets: []
+      };
+    }
+
+    // Filter data by selected year range
+    const filteredData = drenajeData.filter(item => 
+      item.Año >= startYear && item.Año <= endYear
+    );
+
+    // Group by year and sum values for selected column
+    const yearTotals: { [key: number]: number } = {};
+    filteredData.forEach(item => {
+      const columnValue = item[selectedColumn as keyof DrenajePluvialData] as number;
+      if (!yearTotals[item.Año]) {
+        yearTotals[item.Año] = 0;
+      }
+      yearTotals[item.Año] += columnValue || 0;
+    });
+
+    // Sort years - ensure all years in range are included, even if 0
+    const allYears = [];
+    for (let year = startYear; year <= endYear; year++) {
+      allYears.push(year);
+    }
+    const years = allYears.filter(year => yearTotals[year] !== undefined || filteredData.some(item => item.Año === year));
+    const totals = years.map(year => yearTotals[year] || 0);
+
+    // Generate colors for pie chart
+    const colors = [
+      'rgba(54, 162, 235, 0.6)',
+      'rgba(255, 99, 132, 0.6)',
+      'rgba(75, 192, 192, 0.6)',
+      'rgba(255, 206, 86, 0.6)',
+      'rgba(153, 102, 255, 0.6)',
+    ];
+    const borderColors = [
+      'rgba(54, 162, 235, 1)',
+      'rgba(255, 99, 132, 1)',
+      'rgba(75, 192, 192, 1)',
+      'rgba(255, 206, 86, 1)',
+      'rgba(153, 102, 255, 1)',
+    ];
+
+    return {
+      labels: years.map(year => year.toString()),
+      datasets: [
+        {
+          label: selectedColumn,
+          data: totals,
+          backgroundColor: colors.slice(0, years.length),
+          borderColor: borderColors.slice(0, years.length),
+          borderWidth: 1,
+        },
+      ],
+    };
+  }, [drenajeData, startYear, endYear, selectedColumn]);
+
+  const pieChartOptions = {
+    responsive: true,
+    maintainAspectRatio: true,
+    aspectRatio: 1.5,
+    layout: {
+      padding: {
+        top: 10,
+        bottom: 10,
+        left: 10,
+        right: 10,
+      },
+    },
+    plugins: {
+      legend: {
+        display: true,
+        position: 'right' as const,
+        labels: {
+          boxWidth: 12,
+          padding: 8,
+          usePointStyle: true,
+        },
+      },
+      title: {
+        display: false,
+      },
+      tooltip: {
+        callbacks: {
+          label: function(context: any) {
+            const label = context.label || '';
+            const value = context.parsed || 0;
+            const total = context.dataset.data.reduce((a: number, b: number) => a + b, 0);
+            const percentage = total > 0 ? ((value / total) * 100).toFixed(2) : '0.00';
+            const unit = columnUnits[selectedColumn] || '';
+            return `${label}: ${value.toLocaleString('es-DO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ${unit} (${percentage}%)`;
+          },
+        },
+      },
+      datalabels: {
+        display: true,
+        color: function(context: any) {
+          // Use black for all labels
+          return '#000000';
+        },
+        font: {
+          weight: 'bold' as const,
+          size: 11,
+          family: 'Arial, sans-serif',
+        },
+        anchor: 'center' as const,
+        align: function(context: any) {
+          // Position labels at the pie edge
+          return 'end' as const;
+        },
+        offset: 3,
+        clip: false,
+        formatter: function(value: number, context: any) {
+          // Always show label for all segments, including zero values
+          const val = value || 0;
+          const total = context.dataset.data.reduce((a: number, b: number) => (a || 0) + (b || 0), 0);
+          const percentage = total > 0 ? ((val / total) * 100).toFixed(1) : '0.0';
+          const unit = columnUnits[selectedColumn] || '';
+          const formattedValue = val.toLocaleString('es-DO', { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+          return `${formattedValue} ${unit}\n${percentage}%`;
+        },
+      },
+    },
+  };
+
   // Auto-load bridges when bridge localization page is opened
   useEffect(() => {
     if (activeMenu === 'LocalizacionPuentes' && bridges.length === 0 && !bridgesLoading) {
@@ -918,9 +1195,120 @@ function App() {
         >
           Localización de puentes
         </div>
+        <div 
+          className={`menu-item ${activeMenu === 'MantDrenajePluvial' ? 'active' : ''}`}
+          onClick={() => handleMenuChange('MantDrenajePluvial')}
+        >
+          Mant. Drenaje Pluvial
+        </div>
       </div>
 
-      {activeMenu === 'LocalizacionPuentes' ? (
+      {activeMenu === 'MantDrenajePluvial' ? (
+        <div className="drenaje-pluvial-page">
+          <div className="drenaje-pluvial-main-layout">
+            <div className="drenaje-left-column">
+              <div className="description-box-wrapper">
+                <div className="stats-fancy-line"></div>
+                <div className="description-box">
+                  <h3>Descripción</h3>
+                  <p>En esta ventana se presentan las estadisticas anuales de mantenimientos del drenaje pluvial.</p>
+                </div>
+              </div>
+              
+              <div className="period-selection-section">
+                <h3>Seleccione el periodo</h3>
+                <div className="year-selector-group">
+                  <div className="year-selector">
+                    <label>Año inicial:</label>
+                    <select 
+                      value={startYear} 
+                      onChange={(e) => setStartYear(parseInt(e.target.value))}
+                      className="year-dropdown"
+                    >
+                      {[2020, 2021, 2022, 2023, 2024].map(year => (
+                        <option key={year} value={year}>{year}</option>
+                      ))}
+                    </select>
+                  </div>
+                  <div className="year-selector">
+                    <label>Año final:</label>
+                    <select 
+                      value={endYear} 
+                      onChange={(e) => setEndYear(parseInt(e.target.value))}
+                      className="year-dropdown"
+                    >
+                      {[2020, 2021, 2022, 2023, 2024].map(year => (
+                        <option key={year} value={year}>{year}</option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+              </div>
+              
+              <button 
+                className="estadisticas-button"
+                onClick={() => {
+                  if (drenajeData.length === 0) {
+                    handleLoadDrenajeData();
+                  }
+                  setShowStatistics(true);
+                }}
+                disabled={drenajeLoading}
+              >
+                <span className="icon">📊</span> 
+                {drenajeLoading ? 'Cargando...' : 'Estadísticas'} 
+              </button>
+            </div>
+            
+            <div className="drenaje-canvas-area">
+              {showStatistics && (
+                <div className="canvas-quadrants">
+                  <div className="quadrant quadrant-1">
+                    <h4>Inversión por Año</h4>
+                    {drenajeData.length > 0 && (
+                      <div className="chart-container">
+                        <Bar data={inversionChartData} options={inversionChartOptions} />
+                      </div>
+                    )}
+                  </div>
+                  <div className="quadrant quadrant-2">
+                    <h4>Distribución por Año</h4>
+                    <div className="quadrant-dropdown-container">
+                      <label>Seleccione columna:</label>
+                      <select 
+                        value={selectedColumn} 
+                        onChange={(e) => setSelectedColumn(e.target.value)}
+                        className="quadrant-dropdown"
+                      >
+                        {columnOptions.map(option => (
+                          <option key={option} value={option}>{option}</option>
+                        ))}
+                      </select>
+                    </div>
+                    {drenajeData.length > 0 && (
+                      <div className="chart-container">
+                        <Pie 
+                          data={pieChartData} 
+                          options={pieChartOptions}
+                          plugins={[ChartDataLabels]}
+                        />
+                      </div>
+                    )}
+                  </div>
+                  <div className="quadrant quadrant-3">
+                    <h4>Quadrant 3</h4>
+                    {/* Placeholder for future content */}
+                  </div>
+                  <div className="quadrant quadrant-4">
+                    <h4>Quadrant 4</h4>
+                    {/* Placeholder for future content */}
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      ) : activeMenu === 'LocalizacionPuentes' ? (
         <div className="bridge-localization-page">
           <div className="bridge-localization-header">
             <h2>Localización puentes</h2>
