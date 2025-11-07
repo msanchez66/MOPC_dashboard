@@ -1,0 +1,209 @@
+NO,Fecha,Codigo,Provincia,Región,Sector,Avenida,Tramo de la avenida ,Longitud (m),Ancho (m),Tipo de Estructura,Latitude,Longitude
+1,2025-04-01,DNX-P-001,Santo Domingo,Este ,Monte adentro - aeropuerto,Autopista Las Américas,Entrada Hacia el Aeropuerto ,378.0,9.5,,18.4503762779992,-69.6813256602568
+2,2025-04-01,DNX-P-002,Santo Domingo,Este,Barrio Progreso - Santa Lucia,Autopista Las Américas,Entrada hacia La Caleta,50.0,26.0,Tipo cajon con vigas,18.4499353987568,-69.6714436701794
+3,2025-04-01,DNX-P-003,Santo Domingo,Sureste,Boca Chica ,Autopista Las Américas,Entrada Hacia Boca Chica,38.0,18.8,Tipo cajón con vigas,18.4478278286623,-69.6348704336401
+4,2025-04-01,DNX-P-004,Santo Domingo,Este,Boca Chica ,Autovía del Este,Sobre Calle Duarte ,111.0,19.4,Hormigón armado,18.4507226612471,-69.595617532693
+5,2025-04-01,DNX-P-005,Santo Domingo,Sur,El Palmar ,Autopista 6 de Noviembre,Sobre Prolongación 27 de Febrero,64.0,20.6,Hormigón Armado ,18.4547588950165,-69.9810606579095
+6,2025-04-01,DNX-P-006,Santo Domingo,Santo Domingo Oeste,,Autopista 6 de Noviembre,Sobre Arroyo Guajimia,88.0,25.0,Hormigón Armando,18.4491111111102,-69.9921666666631
+7,2025-04-01,DNX-P-007,Distrito_Nacional,Gran Santo Domingo,Ensanche Paraíso ,Jhon F. Kennedy,Winston churchill,45.6,2.8,Puente Peatonal,18.4825045160198,-69.9461033817168
+8,2025-04-01,DNX-P-008,Distrito_Nacional,Gran Santo Domingo,Ensanche Carmelita,Jhon F. Kennedy,Frente a la fabrica Rica,52.0,3.35,Metálica,18.4820189999997,-69.9523349999988
+9,2025-04-01,DNX-P-009,Distrito_Nacional,Gran Santo Domingo,Los Proceres,Autopista Duarte,Km 9,58.0,2.9,,18.4790047731864,-69.9693130500686
+10,2025-04-01,DNX-P-010,Santo Domingo,Oeste ,"Villa Marina, Enriquillo",Autopista Duarte,"Km 9.5, Isabel Aguiar",42.5,2.15,,18.4797169999991,-69.9712889999965
+11,2025-04-01,DNX-P-011,Santo Domingo,Oeste ,Villa Marina - Enriquillo,Autopista Duarte,Km 10,42.0,3.0,"Puente Peatonal Mixto, de pilas de hormigón y vigas metalicas",18.4826109999994,-69.9743249999976
+12,2025-04-01,DNX-P-012,Santo Domingo,Oeste ,El Condado,Autopista Duarte,Km. 11,38.5,3.8,Puente peatonal metálico,18.4933799999991,-69.9863673177874
+13,2025-04-01,DNX-P-013,Santo Domingo,Suroeste,La Finquita,Autopista Duarte,KM 13,40.0,3.4,Puente peatonal mixto con pilas de hormigon y vigas metalicas,18.5014019999994,-69.9969679999976
+14,2025-04-01,DNX-P-014,Santo Domingo,Suroeste,Barrio Independencia,Autopista Duarte,Frente a la estacion de gasolina Sunix,40.0,3.4,Puente peatonal metálico.,18.5504444444441,-70.0525277777766
+15,2025-04-01,DNX-P-015,Santo Domingo,Suroeste,Ensanche El Progreso,Autopista Duarte,Entrada a villa linda,36.2,3.4,Puente peatonal metálico.,18.5345149999994,-70.0133579999976
+16,2025-04-01,DNX-P-016,Santo Domingo,Suroeste,Barrio Nuevo Amanecer,Autopista Duarte,Km 18,36.2,3.0,Puente peatonal metálico,18.5385827648818,-70.0266695564878
+17,2025-04-01,DNX-P-017,Santo Domingo,Suroeste,Villa Hermosa,Autopista Duarte,KM 20,38.4,2.8,"Puente peatonal mixto, atirantado.",18.5407109999997,-70.0333139999988
+18,2025-04-01,DNX-P-018,Distrito_Nacional,Sureste,Gualey,Padre castellano,"Entrada Puente de la 17, direccion Oeste-este",23.0,2.9,"Puente peatonal mixto, simplemente apoyado",18.5043206431927,-69.883411652871
+19,2025-04-01,DNX-P-019,Distrito_Nacional,Sureste,24 de abril,Padre castellano,"Salida Puente de la 17, direccion Oeste-este",23.0,2.9,"Puente peatonal, de pilas de hormigon y vigas metalicas",18.5032776585914,-69.8848450846242
+20,2025-04-01,DNX-P-020,Distrito_Nacional,Gran Santo Domingo,Villa consuelo,V Centenario,Americo Lugo,51.0,2.8,,18.49057256251,-69.9031915957807
+21,2025-04-01,DNX-P-021,Santo Domingo,Suroeste,La guayiga,Autopista Duarte,Sobre Rio Guayiga Km 14,39.0,2.7,,18.5109031738624,-70.008136079389
+22,2025-04-01,DNX-P-022,Santo Domingo,Suroeste,Pedro Brand,Autopista Duarte,Despues del peaje ,39.6,2.7,,18.5669646493532,-70.0875977851898
+23,2025-04-01,DNX-P-023,Santo Domingo,Suroeste,Pedro Brand,Autopista Duarte,Km 27.5,22.2,2.0,,18.5706534686502,-70.095840348574
+24,2025-04-01,DNX-P-024,Santo Domingo,Suroeste,Pedro Brand,Autopista Duarte,KM 28,22.2,2.0,,18.5725397609154,-70.1021342402452
+25,2025-04-01,DNX-P-025,Distrito_Nacional,Gran Santo Domingo,Brisas de la Isabela,Máximo Gomez,Antes de cruzar el puente Presidente J. Peynado,29.0,2.5,,18.5081279999997,-69.9155159999988
+26,2025-04-01,DNX-P-026,Santo Domingo,Este,Riviera del Caribe,Autopista Duarte,Calle Central Jardines de Niviera,16.0,27.0,,18.4840152986145,-69.7252568322202
+27,2025-04-01,DNX-P-027,Santo Domingo,Este,Nuevo Renacer,Autopista del Nordeste,Sobre Carretera Ramón  Matías Mella,46.0,16.0,,18.5271609999994,-69.7499189999976
+28,2025-04-01,DNX-P-028,Santo Domingo,Este,Borojol,Autopista del Nordeste,Sobre el Rio Cachón ,55.0,13.0,Tipo Cajón ,18.5298055555552,-69.7514166666655
+29,2025-04-01,DNX-P-029,Santo Domingo,Este,Borojol,Autopista del Nordeste,Calle de la Gallera ,27.7,13.0,,18.5321014525683,-69.7527528080478
+30,2025-04-01,DNX-P-030,Santo Domingo,Este,Maracho,Circunvalación ,Sobre Autopista del Nordeste,52.0,14.0,Carretera,18.5612845350915,-69.7676897663948
+31,2025-04-01,DNX-P-031,Santo Domingo,Este,El Naranjo,Autopista del Nordeste,Sobre Rio Yabacao,51.0,13.0,,18.5839009053858,-69.7688897719776
+32,2025-04-01,DNX-P-032,Distrito_Nacional,,Gualey,San Vicente de Paúl-Padre Castellano,Sobre rio Ozama(Puente Francisco de Rosario Sanchez),800.0,17.0,Puente metálico en estructura reticular,18.5076492076359,-69.8787151375957
+33,2025-04-01,DNX-P-033,Distrito_Nacional,,Villa Duarte,25 de Febrero-México ,Sobre Rio Ozama (Puente Ramón Matías Mella),365.0,18.4,Puente en  hormigón y acero corten.,18.4815146229009,-69.8826052369078
+34,2025-04-01,DNX-P-034,Santo Domingo,,La barquita,Arz. Fdez. de Navarrete-Av-De Los Restauradores,Sobre el rio Ozama(General Gregorio Luperón),451.45,9.3,Puene metalico de estructura reticular,18.5179008284688,-69.8688816505648
+35,2025-04-01,DNX-P-035,Santo Domingo,,Erriquillo, Charles de Gaulle,Sobre Rio Ozama (Puente Ozama),597.6,24.0,,18.5394614267777,-69.8536276662493
+36,2025-04-01,DNX-P-036,Santo Domingo,Este,"Une los barrios Mira Flores y la Zurza al sur ,con el polvorin al norte",Máximo Gómez-Av-Hemanas Mirabal,Sobre rio Isabela(Puente Francisco J.peynado),516.0,17.6,Puente de hormigón  y Metálico .,18.5103926891272,-69.9153118276183
+37,2025-04-01,DNX-P-037,Distrito_Nacional,,Altos de arroyo hondo,Lic. Jacobo Majluta Azar,Sobre Rio Isabela,297.2,24.5,,18.5167569198173,-69.9532159850375
+38,2025-04-01,DNX-P-038,Distrito_Nacional,,Mejoramiento Social,Expreso V Centenario ,Av. Duarte,338.0,23.0,,18.493321236505,-69.8992682117203
+39,2025-04-01,DNX-P-039,Distrito_Nacional,,Villa Consuelo ,Expreso V Centenario , Av. San Martín,150.0,23.0,,18.4817599764121,-69.9060308696019
+40,2025-04-01,DNX-P-040,Distrito_Nacional,,Villa Juana ,Expreso V Centenario ,Peña Batlle,15.0,23.0,,18.4863629999997,-69.9043959999988
+41,2025-04-01,DNX-P-041,Distrito_Nacional,,Villa Juana ,Expreso V Centenario ,Av. Calle Tunti Cáceres,15.0,23.0,,18.4852777777774,-69.9043888888877
+42,2025-04-01,DNX-P-042,Santo Domingo,Este ,Los Minas ,Av. Venezuela,San Vicente de Paul,26.0,19.4,Tipo Cajón ,18.5093117347262,-69.8762508614991
+43,2025-04-01,DNX-P-043,Distrito_Nacional,,Agua Dulce,Francisco del Rosario Sanchez ,Av. Padre Castellanos ,36.8,19.6,,18.5039125781261,-69.8840197293467
+44,2025-04-01,DNX-P-044,Santo Domingo,Este ,Calero ,AV. España,Av. 25 de Febrero,46.6,20.1,,18.4820161544172,-69.8777738884229
+45,2025-04-01,DNX-P-045,Distrito_Nacional,,, AV. FCO. ALBERTO CAAMAÑO DEÑO,Canal derecho (Dirección Sur-Norte),425.0,11.5,,18.4791666666667,-69.8828055555555
+46,2025-04-01,DNX-P-046,Distrito_Nacional,, Villa Duarte,"Sobre el rio Ozama , Perpendicular a Av. del puerto ",Rio Ozama,160.0,27.0,Puente flotante,18.4794808237424,-69.8820522051182
+47,2025-04-01,DNX-P-047,Distrito_Nacional,,Guachupita,Av. Francisco del Rosario Sánchez,Sobre  Cañada,67.0,20.9,,18.4986111111111,-69.8768055555556
+48,2025-04-01,DNX-P-048,Distrito_Nacional,,Villa Francisca ,Vicente Noble,Calle Rafael Atoa,35.5,12.75,,18.4825349999997,-69.8858579999988
+49,2025-04-01,DNX-P-049,Santo Domingo,,El Faro , AV. 25 DE FEBRERO,Av. 25 de Febrero con Av. El Faro,42.0,19.6,,18.4834722222216,-69.872333333331
+50,2025-04-01,DNX-P-050,Santo Domingo,Este,Reparto Patria Mella , 25 DE FEBRERO,Sobre  Av. San Vicente de Paul,42.0,16.9,,18.4836669962086,-69.8545049288557
+51,2025-04-01,DNX-P-051,Santo Domingo,Este,Reparto Patria Mella , SAN VICENTE DE PAUL,Autopista Las Américas con Av. San Vicente de Paul,39.7,8.78,,18.4848888888879,-69.8536944444409
+52,2025-04-01,DNX-P-052,Santo Domingo,Este ,El Rosal ,SAN VICENTE DE PAUL,PROLONGACION AVENIDA SAN VICENTE DE PAUL,39.7,17.5,,18.4848888888879,-69.8536944444409
+53,2025-04-01,DNX-P-053,Santo Domingo,Este ,Reparto Patria Mella ,San Vicente de Paul,PROLONGACION AVENIDA SAN VICENTE DE PAUL,25.7,17.5,,18.4844166666654,-69.8508888888842
+54,2025-04-01,DNX-P-054,Santo Domingo,Este ,Reparto Patria Mella ,San Vicente de Paul,PROLONGACION AVENIDA SAN VICENTE DE PAUL,50.7,20.76,,18.4848055555543,-69.8487499999953
+55,2025-04-01,DNX-P-055,Santo Domingo,Norte,El centro ,Av. Principal ,Sobre Arroyo Yaguasa ,20.0,8.0,Tipo Cajón ,18.5350257905803,-69.9258351328558
+56,2025-04-01,DNX-P-056,Santo Domingo,,Villa Duarte,25 de febrero,sobre Avenida España,64.6,20.1,,18.4819938032053,-69.8778106275296
+57,2025-04-01,DNX-P-057,Santo Domingo,Este ,Paraíso Oriental, Av. Charles de Gaulle,Sobre Autopista San Isidro ,496.0,18.0,,18.4893114471677,-69.8255396396723
+58,2025-04-01,DNX-P-058,Distrito_Nacional,,La Meseta,Carretera Isabela,Jacobo Majluta,33.0,10.7,,18.510805883472,-69.9578320985781
+59,2025-04-01,DNX-P-059,Santo Domingo,Oeste ,Los Paralejos ,Prolongación  Av. 27 de Febrero ,Av. 27 de febrero con República de Colombia,25.0,20.0,Tipo Cajón. ,18.5048595083994,-69.9991960552306
+60,2025-04-01,DNX-P-060,Distrito_Nacional,,La Zurza,Paseo de los Reyes Católicos ,Paseo de los Reyes Católicos - Av. Máximo Gómez ,44.8,18.2,,18.5057909999997,-69.9157739999988
+61,2025-04-01,DNX-P-061,Distrito_Nacional,,Cristo Rey ,Paseo de lo Reyes de Católicos ,Ramon Cáceres ,40.5,21.3,,18.5076617773372,-69.9192201690871
+62,2025-04-01,DNX-P-062,Distrito_Nacional,,El Caliche ,Paseo de los Reyes Católicos ,Calle Respaldo 42,69.0,20.0,,18.5039015439343,-69.929389116033
+63,2025-04-01,DNX-P-063,Distrito_Nacional,,Barrio Puerto Rico,Paseo de los Reyes Católicos ,Sobre Padre Ignacio Ozmec,147.8,20.8,,18.5032777777775,-69.9312499999988
+64,2025-04-01,DNX-P-064,Santo Domingo,Oeste ,La Cuaba,Calle Pedregal,Sobre Rio matua,30.5,5.7,,18.6043054962025,-70.0323994556324
+65,2025-04-01,DNX-P-065,Santo Domingo,Oeste ,La Cuaba,Carretera La Cuaba,Rio del 22,20.0,6.0,,18.5853529102902,-70.029982616169
+66,2025-04-01,DNX-P-066,Santo Domingo,Oeste ,La cuaba ,Carretera Principal los Aguacates,Arroyo Lajas ,18.0,5.5,tipo cajón ,18.6193495373497,-70.0484993163836
+67,2025-04-01,DNX-P-067,Santo Domingo,Oeste ,La cuaba ,Carretera Principal los Aguacates ,Sobre Cañada,21.3,5.5,,18.6162887514418,-70.0446465118395
+68,2025-04-01,DNX-P-068,Santo Domingo,Oeste ,La Cuaba ,Carretera Principal los Aguacates ,Sobre Arroyo,18.4,5.7,,18.6189015632974,-70.0554528791792
+69,2025-04-01,DNX-P-069,Santo Domingo,Este, Conexión entre el D.N. y Sto Dgo Este	,27 de Febrero- Avenida Las America,Sobre Rio Ozama,784.9,19.0,Colgante,18.4862994958089,-69.8826827191351
+70,2025-04-01,DNX-P-070,Santo Domingo,Este,Enlaza el Distrito Nacional con Santo Domingo este,Las Américas,Sobre Rio Ozama,346.9,33.45,atirantado,18.4865954555352,-69.8823607945248
+71,2025-04-01,DNX-P-071,Santo Domingo,Este,La Barquita ,Héctor J. Diaz ,Sobre el Rio Ozama ,454.0,9.5,,18.5178474532437,-69.8688957197359
+72,2025-04-01,DNX-P-072,Santo Domingo, Oeste,Cantamaco,Carretera los Trinitarios,Sobre Arroyo Cantamaco ,7.1,5.6,tipo cajón ,18.5583937816528,-70.0937077343096
+73,2025-04-01,DNX-P-073,Santo Domingo,Oeste ,Los Corozos ,Av. Pedro Brand,Sobre Arroyo Ampuria,8.3,8.1,Alcantarilla ,18.537951870242,-70.1051746780079
+74,2025-04-01,DNX-P-074,Santo Domingo,Oeste ,Caballona ,Calle Caballona,Circunvalación ,56.2,7.8,Carretero,18.5009239277122,-70.0563655824348
+75,2025-04-01,DNX-P-075,Santo Domingo,Sur,Pantoja ,Autopista Duarte Vieja,Sobre Circunvalación,64.48,10.0,Carretero,18.5602178012258,-70.0697723832069
+76,2025-04-01,DNX-P-076,Santo Domingo,Sur,Buenas Noches ,Circunvalación,Sobre Carretera Hato Nuevo-Palave,12.3,22.0,Carretero,18.4843274412086,-70.0544750553695
+77,2025-04-01,DNX-P-077,Santo Domingo,Oeste ,Los Alcarrizos ,Circunvalacion,Sobre Calle Hermanas Mirabal,40.4,18.0,Carretero,18.5158563743078,-70.0614287858538
+78,2025-04-01,DNX-P-078,Santo Domingo,Oeste ,Satélite ,Circunvalación ,Próximo planta propagas ,11.8,20.0,Carretero,18.5380123853513,-70.0764233316336
+79,2025-04-01,DNX-P-079,Santo Domingo,sur,Pedro Brand ,Circunvalacion,Sobre el Rio Lebrón ,75.2,22.2,Carretero,18.5540387602407,-70.0728069594144
+80,2025-04-01,DNX-P-080,Santo Domingo,Sur,Urb. Eduardo Brito ,Circunvalación ,Sobre la Autopista  Juan pablo duarte,30.4,24.6,Carretero,18.5625091999997,-70.0690589999988
+81,2025-04-01,DNX-P-081,Santo Domingo,Sur,Pedro Brand ,Circunvalación,Sobre el Rio Isabela,109.8,21.0,Carretero,18.5756108401357,-70.0627982686328
+82,2025-04-01,DNX-P-082,Santo Domingo,Sur,PEDREGAL ,Circunvalación,Sobre el Rio Matigüelo,35.5,21.4,Carretero,18.5900608999997,-70.0418110999988
+83,2025-04-01,DNX-P-083,Santo Domingo,Sur,El Pedregal ,Circunvalación,Sobre la Carretera a la Cuaba,10.9,21.0,Carretero,18.5926622999997,-70.0311269999988
+84,2025-04-01,DNX-P-084,Santo Domingo,Sur,El Pedregal ,Circunvalación,Sobre el Rio Matua,61.3,21.2,Carretero,18.5929718557928,-70.0244892200355
+85,2025-04-01,DNX-P-085,Santo Domingo,sur,Higuero,Circunvalación,El Higuero ,10.5,26.2,Carretero,18.5895581487088,-70.0034872171718
+86,2025-04-01,DNX-P-086,Santo Domingo,Sur,Higüero,Circunvalación    ,Sobre Rio Higüero,98.5,21.6,Carretero,18.590135654973,-69.9960421893537
+87,2025-04-01,DNX-P-087,Santo Domingo,Sur,,Circunvalación,Sobre el Rio Yuca,66.8,22.0,,18.5989800446115,-69.9270770078519
+88,2025-04-01,DNX-P-088,Santo Domingo,Sur,,Circunvalación,Sobre enlace Circunvalación,48.5,22.0,carretero,18.5944979999997,-69.9790089999988
+89,2025-04-01,DNX-P-089,Santo Domingo,Sur,El corozo,Circunvalación,Sobre el Rio Mal Nombre,29.5,21.0,Carretero,18.6045721999997,-69.9046046999988
+90,2025-04-01,DNX-P-090,Santo Domingo,Norte,,Circunvalación,Sobre el Rio Dajao,44.5,21.0,Carretero,18.6074032526651,-69.8694678415606
+91,2025-04-01,DNX-P-091,Santo Domingo,Norte ,Higüero ,Circunvalación,Sobre la circunvalación,81.64,9.5,Carretero,18.5945269968029,-69.9790318438616
+92,2025-04-01,DNX-P-092,Santo Domingo,Norte ,Mata Gorda , Entrada Mata Gorda,Sobre Circunvalación ,51.81,10.39,Carretero,18.5932266206321,-69.9337664136514
+93,2025-04-01,DNX-P-093,Santo Domingo,Sur ,,Circunvalación ,Villa Mella- Yamasa,48.5,21.0,Carretero,18.6005649999997,-69.9246059999988
+94,2025-04-01,DNX-P-094,Santo Domingo,Sur,,Carretera Hacienda Estrella,Sobre La Circunvalación,52.41,13.81,Carretero,18.6033358722512,-69.8956366579163
+95,2025-04-01,DNX-P-095,Santo Domingo,Norte,,Sobre  La circunvalación,Circunvalación,50.62,11.4,Carretero,18.6044273999993,-69.8871226999976
+96,2025-04-01,DNX-P-096,Santo Domingo,Norte,La Victoria ,La Victoria,Sobre La Circunvalación ,53.7,12.67,Carretero,18.6097527610748,-69.856079320893
+97,2025-04-01,DNX-P-097,Santo Domingo,Norte,La Victoria ,Circunvalación,Sobre el Rio Tosa,44.1,28.0,Carretero,18.6108123709572,-69.8502630332324
+98,2025-04-01,DNX-P-098,Santo Domingo,Norte,El Aguacate,Circunvalación,Sobre Carretera Mata Mamon - La Victoria ,23.1,21.0,Cajón,18.6086025845736,-69.8307176794682
+99,2025-04-01,DNX-P-099,Santo Domingo,Norte,Naranjal ,Circunvalación,Sobre el Rio Cabón,110.9,21.4,Carretero ,18.5830877769468,-69.8007350687363
+100,2025-04-01,DNX-P-100,Santo Domingo,Norte,Naranjal,Circunvalación,Sobre Calle 30 de Mayo ,19.2,22.8,Carretero,18.5811866084188,-69.7965639186975
+101,2025-04-01,DNX-P-101,Santo Domingo,Norte,Naranjal ,Circunvalación,Sobre 30 de Mayo,19.2,22.8,Carretero,18.5786438966432,-69.7897227818652
+102,2025-04-01,DNX-P-102,Santo Domingo,Norte,El Naranjo ,Circunvalación,Sobre el Rio Ozama,244.1,21.8,,18.5763888888883,-69.7857777777754
+103,2025-04-01,DNX-P-103,Distrito_Nacional,Oeste ,Manganagua,Av 27 de Febrero,Av 27 Febrero - Privada,496.0,9.0,,18.4517946765868,-69.9614534369115
+104,2025-04-01,DNX-P-104,Distrito_Nacional,Sur ,Manganagua,Av. 27 de Febrero,Sobre Av. 27 de Febrero,43.4,3.3,Peatonal ,18.4503611111105,-69.9661666666643
+105,2025-04-01,DNX-P-105,Distrito_Nacional,Oeste ,Quisqueya,Av. 27 de Febrero.,Paso peatonal Quisqueya,40.0,3.2,,18.4567585979173,-69.950414389693
+106,2025-04-01,DNX-P-106,Distrito_Nacional,Oeste ,Ensanche Quisqueya,Av. 27 de Febrero.,Proximo a la Calle Bohechio.,41.0,3.5,,18.4584737591788,-69.9454633958299
+107,2025-04-01,DNX-P-107,Distrito_Nacional,Oeste ,Bella Vista,27 de Febrero,Antes de la calle Padre Emiliano Tardif,38.0,3.55,,18.4604938927708,-69.9402142455029
+108,2025-04-01,DNX-P-108,Distrito_Nacional,,El Vergel,27 De Febrero,Sobre 27 de Febrero-Ortega y Gasset.,170.0,4.4,,18.4732001999997,-69.9184086999988
+109,2025-04-01,DNX-P-109,Distrito_Nacional,,El Vergel,27 de Febrero,Proximo a la Maximo  Gómez,44.9,3.0,,18.4750219999997,-69.9162379999988
+110,2025-04-01,DNX-P-110,Distrito_Nacional,,El Vergel ,27 De Febrero,Gomez- sobre la 27,192.0,4.0,,18.4761109999997,-69.9134529999988
+111,2025-04-01,DNX-P-111,Distrito_Nacional,,La Fuente ,27 de Febrero,Proximo al Puente Duarte,60.0,4.4,,18.4867599999997,-69.8868139999988
+112,2025-04-01,DNX-P-112,Santo Domingo,Este ,Farolito,Las Américas,Próximo Túnel Las Américas,115.0,4.4,,18.4859679999984,-69.8772689999941
+113,2025-04-01,DNX-P-113,Distrito_Nacional,,,27 de Febrero,Av. Leopoldo Navarro,,,,18.4761469999997,-69.9055369999988
+114,2025-04-01,DNX-P-114,Distrito_Nacional,Oeste ,El Millón ,27 de Febrero-Núñez de Cáceres,Prox Av. Núñez de Cáceres,380.0,31.6,,18.4547457875464,-69.9544986316128
+115,2025-04-01,DNX-P-115,Distrito_Nacional,Oeste ,Quisqueya ,Av. 27 de febrero,Próximo a la Carmen Mendoza ,535.0,31.6,,18.4574370113964,-69.9486673395301
+116,2025-04-01,DNX-P-116,Distrito_Nacional,Sur,Quisqueya ,27 de febrero,Plaza lama,1430.0,16.0,,18.4626552963379,-69.9360184313122
+117,2025-04-01,DNX-P-117,Distrito_Nacional,,El vergel,27 de febrero,Tiradentes,,,,18.4752099999997,-69.9159469999988
+118,2025-04-01,DNX-P-118,Distrito_Nacional,,,Las Americas,Sobre el rio ozama,750.0,,,18.4862777777768,-69.8826666666631
+119,2025-04-01,DNX-P-119,Santo Domingo,Este ,Villa Olimpica,Las Americas,Cruce peatonal Hospital Darío Contreras,52.6,3.0,,18.4847498999991,-69.8627146999965
+120,2025-04-01,DNX-P-120,Santo Domingo,Este ,Villa Olimpia,Las Américas,Villa Olimpia,52.6,3.0,,18.4845078999987,-69.8599749999953
+121,2025-04-01,DNX-P-121,Santo Domingo,Este ,Villa Olimpia,Las Américas,Villa Olimpia,52.6,3.0,,18.484460199999,-69.8572211999965
+122,2025-04-01,DNX-P-122,Santo Domingo,Este ,Los 3 ojos,Las americas,Parque Nacional los Tres ojos,72.3,3.0,,18.4819913806762,-69.8447207117915
+123,2025-04-01,DNX-P-123,Santo Domingo,Este ,Arismar,Las Américas,Frente A Central Point,53.4,2.45,,18.4648489999994,-69.8154413999976
+124,2025-04-01,DNX-P-124,Santo Domingo,Este ,Los frailes II,Las Américas,"Km 11, Las amercias",51.2,2.4,,18.4647689999994,-69.8024599999977
+125,2025-04-01,DNX-P-125,Santo Domingo,Este,Zona Franca ,Las Américas,Zona Franca,80.2,2.5,,18.4556666666661,-69.7096944444421
+126,2025-04-01,DNX-P-126,Santo Domingo,Este ,El barrio,Las Américas,Despues del peaje,58.2,2.5,,18.4508176999994,-69.6851087999976
+127,2025-04-01,DNX-P-127,Santo Domingo,Este ,Monte Adentro ,Las Américas ,Proximo a la bomba SUNIX,50.2,2.5,,18.4503116999994,-69.6772185999976
+128,2025-04-01,DNX-P-128,Santo Domingo,Este ,La Caleta ,Autopista Las Américas,Sobre Autopista Las Américas,60.0,5.0,,18.4494372343893,-69.6631287403546
+129,2025-04-01,DNX-P-129,Santo Domingo,Este ,Andrés,Las Américas,Calle Argentina,60.0,6.0,,18.4479166666663,-69.6407777777766
+130,2025-04-01,DNX-P-130,Santo Domingo,Este ,Las Américas,Las Américas ,Túnel Las Américas,1500.0,20.0,,18.4855493841885,-69.8732824532764
+131,2025-04-01,DNX-P-131,Santo Domingo,Este ,La isabelita,Las Américas ,Sobre Avenida Charles de Gaulle ,85.0,20.0,,18.4698802999988,-69.8301090999953
+132,2025-04-01,DNX-P-132,Santo Domingo,,Santa Lucia,Marginal las americas,Sobre elevado,27.0,17.0,,18.4498809249332,-69.6714925106891
+133,2025-04-01,DNX-P-133,Santo Domingo,Este,Andrés,Autopista Las Américas,Las Américas - Carretera Puerto Caucedo,960.0,20.0,,18.4488006904599,-69.6534935028051
+134,2025-04-01,DNX-P-134,Santo Domingo,,El higo,Las Americas,Marginal las americas - Calle Duarte,70.0,25.0,,18.4476929999997,-69.6348752999988
+135,2025-04-01,DNX-P-135,Santo Domingo,,Los Tres ojos,Las americas,Av 27 de febrero,50.0,,,18.4841498999997,-69.8505930999988
+136,2025-04-01,DNX-P-136,Santo Domingo,Este ,Reparto Patria Mella ,Las Américas ,Marginal las americas,568.0,10.0,,18.4841498999993,-69.8505930999976
+137,2025-04-01,DNX-P-137,Santo Domingo,,,Las americas,Av. estados unidos,,,,18.4814810999993,-69.8407654999976
+138,2025-04-01,DNX-P-138,Santo Domingo,Este,Monte Adentro ,Las Américas ,Aeropuerto,378.0,9.5,,18.450362217171,-69.680941813131
+139,2025-04-01,DNX-P-139,Santo Domingo,Este ,Arismar ,Las Américas,KM 14 Hipodormo,375.0,8.0,,18.4653291999991,-69.7788303999965
+140,2025-04-01,DNX-P-140,Santo Domingo,Este ,La Caleta,Autopista Las Américas,La Caleta,500.0,30.0,Armado ,18.450037483233,-69.6715157088286
+141,2025-04-01,DNX-P-141,Santo Domingo,,Andres,Las americas,Carretera Puerto Caucedo,,,,18.4488025999997,-69.6534048999988
+142,2025-04-01,DNX-P-142,Santo Domingo,Este,Villa flor,Las Américas,Antes del Parque del Mar,32.0,14.0,,18.4586944444438,-69.7218055555532
+143,2025-04-01,DNX-P-143,Santo Domingo,Norte,Cuesta Brava,Jacobo Majluta,Sobre Rio Isabela,484.8,20.4,,18.5168209245618,-69.9532023355744
+144,2025-04-01,DNX-P-144,Santo Domingo,Norte,Ciudad Bonita ,Charles de Gaulle,Sobre el Rio Yaguasa,46.0,22.2,tipo cajón ,18.5466648906245,-69.9179667383069
+145,2025-04-01,DNX-P-145,Santo Domingo,Este ,Brisa del Este ,Charles de gaulle,Sobre Rio Ozama,712.0,20.4,,18.5395192174263,-69.8536448141481
+146,2025-04-01,DNX-P-146,Santo Domingo,Norte,Ciudad Modelo ,Jacobo Majluta ,Calle principal,33.1,24.4,,18.553422202578,-69.9446125717775
+147,2025-04-01,DNX-P-147,Santo Domingo,Norte,Villa Nueva ,Charles de Gaulle,Estacion metro Hnas Mirabal,356.0,17.0,,18.5455482776203,-69.9004712606799
+148,2025-04-01,DNX-P-148,Santo Domingo,Norte,Villa Mella ,Charles de gaulle,Ney Arias Lora,34.4,3.3,,18.5479585140907,-69.8834812207659
+149,2025-04-01,DNX-P-149,Santo Domingo,Norte,Libertad,Charles de Gaulle,Antes del Colegio mi pequeño hogar,34.4,3.3,,18.5430375096302,-69.8625926347949
+150,2025-04-01,DNX-P-150,Distrito_Nacional,Sur ,Cuesta Hermosa ,Carretera La Isabela ,Sobre Rio Arroyo Hondo ,22.0,16.0,Tipo Cajón ,18.507757136606,-69.9475062362808
+151,2025-04-01,DNX-P-151,Santo Domingo,Norte,La Cuaba ,La Cuaba - Carretera el Limón ,Sobre el Rio Higüero,30.66,6.5,Alcantarilla,18.6524123304171,-70.0668636856508
+152,2025-04-01,DNX-P-152,Santo Domingo,Oeste ,Los Tocones ,La Cuaba ,La Cuaba - El Limón ,49.6,6.5,Alcantarilla,18.6568590451245,-70.0729399861772
+153,2025-04-01,DNX-P-153,Santo Domingo,Norte,La Cuaba ,La Cuaba ,Sobre Arroyo ,12.2,8.0,Tipo Cajón ,18.6463753283108,-70.0593088836502
+154,2025-04-01,DNX-P-154,Santo Domingo,Norte ,Pedro Brand ,Prolongación Las Carreras,Sobre Río Lebrón,,,,18.5552668365195,-70.0776843188745
+155,2025-04-01,DNX-P-155,Distrito_Nacional,Norte,Barrio 23,Villa 23,Pantoja ,28.0,5.0,Alcantarilla ,18.5404312889227,-69.988550375989
+156,2025-04-01,DNX-P-156,Distrito_Nacional,Norte,Las Flores ,Calle 3ra ,Calle 3ra- Calle Upia ,,,,18.5416944444438,-69.9879722222199
+157,2025-04-01,DNX-P-157,Distrito_Nacional,Norte ,Palma Real ,Calle Isabela Monumental ,Calle Peña Gomez,,,,18.5319138766708,-69.9902305530973
+158,2025-04-01,DNX-P-158,Santo Domingo,Norte ,Palmarejo,Carretera Progreso,Sobre Rio Isabela ,24.45,9.0,Tipo Cajón ,18.5484882380789,-69.9941326256433
+159,2025-04-01,DNX-P-159,Distrito_Nacional,,Cuesta brava,Carretera la Isabela,Calle florencia,10.5,5.2,Cajón,18.5175464999994,-69.9629317999976
+160,2025-04-01,DNX-P-160,Distrito_Nacional,,Cuesta brava,Carretera la Isabela,Hacia fundación,15.0,6.3,,18.5173499999997,-69.9631899999988
+161,2025-04-01,DNX-P-161,Distrito_Nacional,Sur,Ensanche Naco,Avenida Ortega y Gasset,Frente al Hospital Central de las Fuerzas Armadas,25.0,2.4,,18.4812039999997,-69.9207449999988
+162,2025-04-01,DNX-P-162,Distrito_Nacional,Sur,Piantini,John F Kennedy,Galería 360,36.25,3.12,,18.4836069999993,-69.9362749999976
+163,2025-04-01,DNX-P-163,Distrito_Nacional,Sur,Piantini,Av. John F. Kennedy,Frenta  a plaza Hache ,47.7,3.1,,18.4824819999997,-69.9242249999988
+164,2025-04-01,DNX-P-164,Distrito_Nacional,Sur,Ensanche La Fe ,Av. John F Kennedy,Frente Al Olimpico ,35.4,3.3,,18.4820555555549,-69.917333333331
+165,2025-04-01,DNX-P-165,Distrito_Nacional,Sur,Ensanche Miraflores,Av. John F Kennedy,Proximo  a Calle Los Periodista,40.6,2.75,,18.4816189999997,-69.9097079999988
+166,2025-04-01,DNX-P-166,Distrito_Nacional,Sur,Villa Juana,Av. Expreso V Centenario ,FRENTE A BOMBA TOTAL ENERGIES,41.9,2.3,,18.4834059999994,-69.9049709999976
+167,2025-04-01,DNX-P-167,Distrito_Nacional,Sur,Villa Juana ,Av. Expreso  V Centenario,Estación Mauricio Báez,51.4,2.4,,18.4877289999997,-69.9043969999988
+168,2025-04-01,DNX-P-168,Distrito_Nacional,Sur,Villa Consuelo,Av. Expreso V Centenario ,Americo Lugo ,41.9,2.4,,18.49052,-69.903231
+169,2025-04-01,DNX-P-169,Distrito_Nacional,Sur,Agua Dulce ,Av. Padre Castellanos,Estación Eduardo Brito,22.1,2.8,,18.5033589999997,-69.8848569999988
+170,2025-04-01,DNX-P-170,Distrito_Nacional,Sur,Agua Dulce ,Av. Padre Castellanos,Parada de Gualey ,23.4,2.85,,18.5043611111105,-69.8834166666643
+171,2025-04-01,DNX-P-171,Distrito_Nacional,Sur,Constelacion ,Av. de los Proceres ,Frente a ONAPI ,35.8,2.9,,18.4878611111108,-69.9648055555544
+172,2025-04-01,DNX-P-172,Distrito_Nacional,,Jardines del caribe,Núñez de cáceres ,Autopista 30 de mayo,,,,18.4352727794016,-69.9440736183841
+173,2025-04-01,DNX-P-173,Santo Domingo,Este ,Los Tres Ojos ,Avenida Ecológica,Sobre Charles de Gaulle,46.0,10.0,,18.4832833179602,-69.8269505172578
+174,2025-04-01,DNX-P-174,Distrito_Nacional,,,Autopista Duarte,Luperón,,,,18.4786581999988,-69.9669328999953
+175,2025-04-01,DNX-P-175,Santo Domingo,Este,El Pedregal ,Circunvalación S.D. ,Sobre Enlace 1 Circunvalación S.D. ,43.18,29.5,Carretero ,18.5889766701071,-69.9561109932011
+176,2025-04-01,DNX-P-176,Santo Domingo,Sur,,Circunvalación ,Sobre el Rio Yuca,75.1,8.16,Carretero,18.5986924812734,-69.9268027589413
+177,2025-04-01,DNX-P-177,Santo Domingo,Sur,Marbella,Autopista del Nordeste,Calle Decimotercera,11.1,15.0,Carretero,18.4692019154078,-69.7246673743118
+178,2025-04-01,DNX-P-178,Santo Domingo,Sur,El Palmar ,Autopista 6 de Noviembre,Autopist 6 De Noviembre,49.13,9.66,Paso a Desnivel ,18.4524220967835,-69.9840835457712
+179,2025-04-01,DNX-P-179,Santo Domingo,Sur ,Manoguayabo ,Avenida Los Beisbolistas,Sobre Arroyo Manoguayabo ,28.0,7.0,,18.4783501653185,-70.0156386175087
+180,2025-04-01,DNX-P-180,Santo Domingo,Sur ,Engombe,Calle Santa Teresa de Jesús ,Sobre Arroyo Guajimia ,20.5,6.5,Tipo Cajón ,18.4587039926932,-69.9922066701274
+181,2025-04-01,DNX-P-181,Santo Domingo,Sur ,Bayona ,Avenida Mexico ,Sobre Arroyo Guajimia ,18.5,6.1,Tipo Cajón ,18.4641456697049,-69.9923364535448
+182,2025-04-01,DNX-P-182,Santo Domingo,Sur ,Las Caobas ,Calle Orlando Martínez,Sobre Cañada ,12.0,6.9,Tipo Cajón ,18.4699230257677,-69.9963064091953
+183,2025-04-01,DNX-P-183,Santo Domingo,Sur,Manoguayabo ,Calle Manzana 28,Sobre Cañada ,9.3,6.5,Tipo Cajón ,18.4755875286344,-69.9989961435117
+184,2025-04-01,DNX-P-184,Santo Domingo,Sur ,Bella Colina ,Avenida La Coordillera,Sobre Arroyo Guazimar,21.8,5.3,Tipo Cajón ,18.480568319561,-70.0136936936966
+185,2025-04-01,DNX-P-185,Santo Domingo,Sur ,Bella Colina ,Avenida la Cordillera,Arroyo Guazimar ,9.6,5.8,Tipo Cajón ,18.4809454391685,-70.0130287306443
+186,2025-04-01,DNX-P-186,Santo Domingo,Este,La vijia,Hacia Hato viejo 2,Sobre Rio Brujuela,25.0,8.0,,18.5195833164873,-69.626559774099
+187,2025-04-01,DNX-P-187,Santo Domingo,Este,La Vigia ,Carretera Ramon Matías Mella,Sobre Rio ,26.0,6.0,,18.5134129966917,-69.637966482459
+188,2025-04-01,DNX-P-188,Santo Domingo,Este ,Villa Duarte,Calle Real ,Sobre cañada ,28.0,6.0,,18.4783158732893,-69.877347951522
+189,2025-04-01,DNX-P-189,Santo Domingo,Santo Domingo Oeste ,Hato nuevo,C.Pastora Rosa Nieve,Arroyo Manoguayabo,20.0,6.0,,18.494979999999,-70.0260909999964
+190,2025-04-01,DNX-P-190,Santo Domingo,Santo Domingo Oeste,Hato Nuevo,Carretera Hato nuevo,Sobre Arroyo Manoguayabo,16.4,11.0,,18.4846099999991,-70.0308799999964
+191,2025-04-01,DNX-P-191,Santo Domingo,Santo Domingo,Hato nuevo,Carretera Hato Nuevo,Sobre Arroyo Varia,12.0,6.0,,18.5006479999991,-70.0378289999964
+192,2025-04-01,DNX-P-192,Santo Domingo,Santo Domingo Oeste ,La guayiga,Autopista Duarte ,Sobre el Rio Lebrón,40.0,28.0,,18.5393331648137,-70.0290203806893
+193,2025-04-01,DNX-P-193,Santo Domingo, Oeste,La guayiga,C.Duarte,Sobre Rio Lebrón,40.0,8.0,,18.5383489999994,-70.0297889999976
+194,2025-04-01,DNX-P-194,Santo Domingo,Oeste ,Lebrón ,Calle Padre Roberto,Sobre el Rio Lebrón,,,,18.5363608905064,-70.0370148896839
+195,2025-04-01,DNX-P-195,Santo Domingo,Oeste ,El Progreso ,Napoleón Bonaparte,Sobre el Rio Lebrón,72.0,10.0,,18.5365861727505,-70.0450245817187
+196,2025-04-01,DNX-P-196,Santo Domingo,,Urbanización Flor de Liz,C.Maria de Toledo,Sobre el rio lebrón ,11.0,2.2,,18.5549147419164,-70.0745444338058
+197,2025-04-01,DNX-P-197,Santo Domingo,Oeste ,KM-13 Autopista Duarte,Autopista Duarte,Carretera Duarte vieja,17.0,8.0,,18.5065674811549,-70.0039017970187
+198,2025-04-01,DNX-P-198,Santo Domingo,Oeste ,Ciudad de Dios II,Carretera Hato nuevo,Sobre Rio Lebrón ,20.0,7.0,,18.5403046826422,-70.0600484283556
+199,2025-04-01,DNX-P-199,Distrito_Nacional,,La Cementera ,Carretera la Arenita,Sobre rio Arroyo hondo,22.0,4.5,,18.5087669999978,-69.9401369999917
+200,2025-04-01,DNX-P-200,Santo Domingo,Santo Domingo ,Barrio la fe ,Calle Primera,,,,,18.526639999999,-70.0399839999965
+201,2025-04-01,DNX-P-201,Distrito_Nacional,,Las Flores ,Calle Máximo Gómez,Nicolás de Ovando,,,,18.4997069999997,-69.9154779999988
+202,2025-04-01,DNX-P-202,Santo Domingo,Norte,Sabana Perdida,AV. Charles de Gaulle,AV. Charles de Gaulle ,30.0,3.0,,18.5452389363575,-69.8658416743081
+203,2025-04-01,DNX-P-203,Distrito_Nacional,Sur ,12 de haina,Carretera Sánchez,Sobre avenida independencia,680.0,18.0,,18.4263225483099,-69.9960162373807
+204,2025-04-01,DNX-P-204,Distrito_Nacional,Distrito Nacional,Las 800TA,Calle Isabel de torres,Sobre Rio Arroyo Hondo,16.0,8.0,,18.5015002953193,-69.9621246547923
+205,2025-04-01,DNX-P-205,Santo Domingo,Este ,Andrés ,Las Américas,Sobre Las Américas,60.0,6.0,,18.4511289000282,-69.6282448282101
+206,2025-04-01,DNX-P-206,Santo Domingo,Norte ,La Victoria ,Carrete el Ocho ,Sobre Rio La Victoria ,,,,18.6044591128093,-69.8371438428716
+207,2025-04-01,DNX-P-207,Santo Domingo,Oeste ,Los Peralejos ,República de Colombia ,Sobre Autopista Duarte ,70.0,17.0,,18.5027607348179,-69.998814966033
+208,2025-04-01,DNX-P-208,Santo Domingo,Oeste ,La Guayiga ,Calle Penetración  ,Sobre Rio Lebrón ,30.0,18.0,,18.5511842105999,-70.063412708561
